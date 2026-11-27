@@ -332,6 +332,16 @@ const translations = {
 };
 
 function setLanguage(lang) {
+  const manualFiles = {
+  en: "files/User_Manual_EN.pdf",
+  fr: "files/User_Manual_FR.pdf",
+  ar: "files/User_Manual_AR.pdf"
+};
+
+const manualButton = document.getElementById("manualDownload");
+
+manualButton.href = manualFiles[lang];
+manualButton.download = manualFiles[lang].split("/").pop();
 
   document.querySelectorAll("[data-i18n]").forEach(element => {
     const key = element.getAttribute("data-i18n");
