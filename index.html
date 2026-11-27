@@ -4,85 +4,91 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>EDU-PLC | Project Files</title>
+
 <style>
 *{box-sizing:border-box}
+
 body{
-  margin:0;background:#0b1715;color:#edf5f1;
-  font-family:Arial,sans-serif;line-height:1.6
+  margin:0;
+  background:#0b1715;
+  color:#edf5f1;
+  font-family:Arial,sans-serif;
+  line-height:1.6;
 }
+
 header{
-  text-align:center;padding:55px 20px 35px;
-  background:linear-gradient(145deg,#123e35,#0b1715)
+  text-align:center;
+  padding:35px 20px;
+  background:linear-gradient(145deg,#123e35,#0b1715);
 }
-.logo{font-size:48px;font-weight:900;letter-spacing:5px;color:#57d6a1}
+
+.logo{
+  font-size:48px;
+  font-weight:900;
+  letter-spacing:5px;
+  color:#57d6a1;
+}
+
 header p{color:#b7c9c1}
-main{max-width:760px;margin:30px auto;padding:20px}
+
+.language-switch{
+  display:flex;
+  justify-content:center;
+  gap:10px;
+  margin:20px auto 0;
+}
+
+.language-switch button{
+  background:#12231e;
+  color:#edf5f1;
+  border:1px solid #57d6a1;
+  padding:9px 16px;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+.language-switch button.active{
+  background:#28a878;
+  color:#06150f;
+}
+
+main{
+  max-width:760px;
+  margin:30px auto;
+  padding:20px;
+}
+
 h2{color:#57d6a1}
+
 .file{
-  display:flex;justify-content:space-between;align-items:center;
-  gap:12px;padding:17px;margin:12px 0;
-  border:1px solid #29483e;border-radius:12px;background:#12231e
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  padding:17px;
+  margin:12px 0;
+  border:1px solid #29483e;
+  border-radius:12px;
+  background:#12231e;
 }
-.file small{display:block;color:#a8bbb2}
+
+.file small{
+  display:block;
+  color:#a8bbb2;
+}
+
 a.btn{
-  background:#28a878;color:#06150f;padding:9px 15px;
-  border-radius:8px;text-decoration:none;font-weight:bold
+  background:#28a878;
+  color:#06150f;
+  padding:9px 15px;
+  border-radius:8px;
+  text-decoration:none;
+  font-weight:bold;
+  white-space:nowrap;
 }
-footer{text-align:center;padding:30px;color:#91a89e;font-size:13px}
-@media(max-width:480px){
- .file{align-items:flex-start;flex-direction:column}
-}
-</style>
-</head>
-<body>
-<header>
-  <div class="logo">EDU-PLC</div>
-  <h1>Educational Automation Controller</h1>
-  <p>ISA · Instrumentation & Automated Systems</p>
-  <p>Hardware Documentation · Revision 1.0 · 2026</p>
-</header>
 
-<main>
-<h2>Project Overview</h2>
-<p>
-EDU-PLC is an educational automation controller
-designed for learning electronics, programming
-and industrial automation.
-</p>
-
-<h2>Project Downloads</h2>
-
-<div class="file">
-  <div><b>KiCad Project</b><small>Editable PCB and schematic source</small></div>
-  <a class="btn" href="files/KiCad_Project.zip">Download</a>
-</div>
-
-<div class="file">
-  <div><b>Gerber Files</b><small>PCB manufacturing package</small></div>
-  <a class="btn" href="files/Gerber_Files.zip">Download</a>
-</div>
-
-<div class="file">
-  <div><b>Schematic PDF</b><small>Electrical circuit diagram</small></div>
-  <a class="btn" href="files/Schematic.pdf">Download</a>
-</div>
-
-<div class="file">
-  <div><b>Bill of Materials</b><small>Components list</small></div>
-  <a class="btn" href="files/BOM.xlsx">Download</a>
-</div>
-
-<div class="file">
-  <div><b>User Manual</b><small>Installation and operating guide</small></div>
-  <a class="btn" href="files/User_Manual.pdf">Download</a>
-</div>
-</main>
-
-<footer>
-Designed by Abdelbasat Baghdadi<br>
-Supervised by prof.Tahri Khalid <br>
-Made in Morocco · Educational Use Only
-<section style="
+.contact{
   max-width:760px;
   margin:20px auto;
   padding:25px 20px;
@@ -90,26 +96,265 @@ Made in Morocco · Educational Use Only
   background:#12231e;
   border:1px solid #29483e;
   border-radius:12px;
-">
-  <h2 style="color:#57d6a1">Contact Me</h2>
-  <p style="color:#b7c9c1">
-    Interested in manufacturing, customizing, or designing a project? 
-    Feel free to contact me to discuss your ideas, request a custom design, or collaborate on a new project.
+}
+
+.contact p{color:#b7c9c1}
+
+.contact a{
+  display:inline-block;
+  background:#28a878;
+  color:#06150f;
+  padding:11px 22px;
+  border-radius:8px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+footer{
+  text-align:center;
+  padding:30px;
+  color:#91a89e;
+  font-size:13px;
+}
+
+body[dir="rtl"]{
+  font-family:Arial,sans-serif;
+}
+
+body[dir="rtl"] .file{
+  text-align:right;
+}
+
+body[dir="rtl"] .file a{
+  direction:ltr;
+}
+
+@media(max-width:480px){
+  .file{
+    align-items:flex-start;
+    flex-direction:column;
+  }
+
+  .logo{font-size:38px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">EDU-PLC</div>
+
+  <h1 data-i18n="title">
+    Educational Automation Controller
+  </h1>
+
+  <p data-i18n="subtitle">
+    ISA · Instrumentation & Automated Systems
   </p>
+
+  <p data-i18n="revision">
+    Hardware Documentation · Revision 1.0 · 2026
+  </p>
+
+  <div class="language-switch">
+    <button onclick="setLanguage('en')" id="btn-en" class="active">English</button>
+    <button onclick="setLanguage('fr')" id="btn-fr">Français</button>
+    <button onclick="setLanguage('ar')" id="btn-ar">العربية</button>
+  </div>
+</header>
+
+<main>
+
+<h2 data-i18n="overview">Project Overview</h2>
+
+<p data-i18n="description">
+EDU-PLC is an educational automation controller
+designed for learning electronics, programming
+and industrial automation.
+</p>
+
+<h2 data-i18n="downloads">Project Downloads</h2>
+
+<div class="file">
+  <div>
+    <b data-i18n="kicad">KiCad Project</b>
+    <small data-i18n="kicad_desc">Editable PCB and schematic source</small>
+  </div>
+  <a class="btn" href="files/KiCad_Project.zip" data-i18n="download">Download</a>
+</div>
+
+<div class="file">
+  <div>
+    <b data-i18n="gerber">Gerber Files</b>
+    <small data-i18n="gerber_desc">PCB manufacturing package</small>
+  </div>
+  <a class="btn" href="files/Gerber_Files.zip" data-i18n="download">Download</a>
+</div>
+
+<div class="file">
+  <div>
+    <b data-i18n="schematic">Schematic PDF</b>
+    <small data-i18n="schematic_desc">Electrical circuit diagram</small>
+  </div>
+  <a class="btn" href="files/Schematic.pdf" data-i18n="download">Download</a>
+</div>
+
+<div class="file">
+  <div>
+    <b data-i18n="bom">Bill of Materials</b>
+    <small data-i18n="bom_desc">Components list</small>
+  </div>
+  <a class="btn" href="files/BOM.xlsx" data-i18n="download">Download</a>
+</div>
+
+<div class="file">
+  <div>
+    <b data-i18n="manual">User Manual</b>
+    <small data-i18n="manual_desc">
+      Installation and operating guide
+    </small>
+  </div>
+
+  <a class="btn"
+     id="manualDownload"
+     href="files/User_Manual_EN.pdf"
+     download
+     data-i18n="download">
+    Download
+  </a>
+</div>
+
+</main>
+
+<section class="contact">
+  <h2 data-i18n="contact_title">Contact Me</h2>
+
+  <p data-i18n="contact_text">
+    Interested in manufacturing, customizing, or designing a project?
+    Feel free to contact me to discuss your ideas, request a custom design,
+    or collaborate on a new project.
+  </p>
+
   <a href="mailto:babdelbasset2017@gmail.com"
-     style="
-       display:inline-block;
-       background:#28a878;
-       color:#06150f;
-       padding:11px 22px;
-       border-radius:8px;
-       text-decoration:none;
-       font-weight:bold;
-     ">
+     data-i18n="email_button">
     Send Me an Email
   </a>
 </section>
+
+<footer>
+  <span data-i18n="designed">Designed by Abdelbasat Baghdadi</span><br>
+  <span data-i18n="supervised">Supervised by Prof. Tahri Khalid</span><br>
+  <span data-i18n="made">Made in Morocco · Educational Use Only</span>
 </footer>
+
+<script>
+const translations = {
+
+  en: {
+    title:"Educational Automation Controller",
+    subtitle:"ISA · Instrumentation & Automated Systems",
+    revision:"Hardware Documentation · Revision 1.0 · 2026",
+    overview:"Project Overview",
+    description:"EDU-PLC is an educational automation controller designed for learning electronics, programming and industrial automation.",
+    downloads:"Project Downloads",
+    kicad:"KiCad Project",
+    kicad_desc:"Editable PCB and schematic source",
+    gerber:"Gerber Files",
+    gerber_desc:"PCB manufacturing package",
+    schematic:"Schematic PDF",
+    schematic_desc:"Electrical circuit diagram",
+    bom:"Bill of Materials",
+    bom_desc:"Components list",
+    manual:"User Manual",
+    manual_desc:"Installation and operating guide",
+    download:"Download",
+    contact_title:"Contact Me",
+    contact_text:"Interested in manufacturing, customizing, or designing a project? Feel free to contact me to discuss your ideas, request a custom design, or collaborate on a new project.",
+    email_button:"Send Me an Email",
+    designed:"Designed by Abdelbasat Baghdadi",
+    supervised:"Supervised by Prof. Tahri Khalid",
+    made:"Made in Morocco · Educational Use Only"
+  },
+
+  fr: {
+    title:"Contrôleur Éducatif d'Automatisation",
+    subtitle:"ISA · Instrumentation et Systèmes Automatisés",
+    revision:"Documentation technique · Révision 1.0 · 2026",
+    overview:"Présentation du projet",
+    description:"EDU-PLC est un contrôleur éducatif basé sur ESP32, conçu pour apprendre l'électronique, la programmation et l'automatisation.",
+    downloads:"Téléchargement du projet",
+    kicad:"Projet KiCad",
+    kicad_desc:"Fichiers PCB et schéma modifiables",
+    gerber:"Fichiers Gerber",
+    gerber_desc:"Fichiers pour la fabrication du PCB",
+    schematic:"Schéma électrique PDF",
+    schematic_desc:"Diagramme du circuit électrique",
+    bom:"Liste des composants",
+    bom_desc:"Nomenclature des composants",
+    manual:"Manuel d'utilisation",
+    manual_desc:"Guide d'installation et d'utilisation",
+    download:"Télécharger",
+    contact_title:"Me contacter",
+    contact_text:"Vous souhaitez fabriquer, personnaliser ou concevoir un projet ? Contactez-moi pour discuter de vos idées, demander une conception personnalisée ou collaborer sur un nouveau projet.",
+    email_button:"Envoyer un e-mail",
+    designed:"Conçu par Abdelbasat Baghdadi",
+    supervised:"Encadré par le Prof. Tahri Khalid",
+    made:"Fabriqué au Maroc · Usage éducatif uniquement"
+  },
+
+  ar: {
+    title:"وحدة تحكم تعليمية للأتمتة",
+    subtitle:"ISA · أجهزة القياس والأنظمة المؤتمتة",
+    revision:"الوثائق التقنية · الإصدار 1.0 · 2026",
+    overview:"نبذة عن المشروع",
+    description:"EDU-PLC لوحة تحكم تعليمية تعتمد على ESP32، صُممت لتعلم الإلكترونيات والبرمجة والأتمتة.",
+    downloads:"تحميل ملفات المشروع",
+    kicad:"ملفات مشروع KiCad",
+    kicad_desc:"ملفات التصميم والمخطط القابلة للتعديل",
+    gerber:"ملفات Gerber",
+    gerber_desc:"ملفات تصنيع لوحة PCB",
+    schematic:"المخطط الكهربائي PDF",
+    schematic_desc:"رسم الدارة الكهربائية",
+    bom:"قائمة المكونات",
+    bom_desc:"لائحة العناصر الإلكترونية",
+    manual:"دليل الاستعمال",
+    manual_desc:"دليل التركيب والتشغيل",
+    download:"تحميل",
+    contact_title:"اتصل بي",
+    contact_text:"هل ترغب في تصنيع مشروع أو تخصيصه أو تصميم مشروع جديد؟ يسعدني التواصل معك لمناقشة أفكارك أو طلب تصميم خاص أو التعاون في مشروع جديد.",
+    email_button:"أرسل لي بريداً إلكترونياً",
+    designed:"تصميم: عبد الباسط البغدادي",
+    supervised:"تحت إشراف الأستاذ طاهري خالد",
+    made:"صنع في المغرب · للاستعمال التعليمي فقط"
+  }
+
+};
+
+function setLanguage(lang) {
+
+  document.querySelectorAll("[data-i18n]").forEach(element => {
+    const key = element.getAttribute("data-i18n");
+    element.textContent = translations[lang][key];
+  });
+
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  document.body.dir = lang === "ar" ? "rtl" : "ltr";
+
+  document.querySelectorAll(".language-switch button").forEach(button => {
+    button.classList.remove("active");
+  });
+
+  document.getElementById("btn-" + lang).classList.add("active");
+
+  localStorage.setItem("eduPLC_language", lang);
+}
+
+// Load saved language or use English by default
+const savedLanguage = localStorage.getItem("eduPLC_language") || "en";
+setLanguage(savedLanguage);
+</script>
+
 </body>
 </html>
-
