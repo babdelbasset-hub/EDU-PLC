@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EDU-PLC | Project Files</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;background:#0b1715;color:#edf5f1;
+  font-family:Arial,sans-serif;line-height:1.6
+}
+header{
+  text-align:center;padding:55px 20px 35px;
+  background:linear-gradient(145deg,#123e35,#0b1715)
+}
+.logo{font-size:48px;font-weight:900;letter-spacing:5px;color:#57d6a1}
+header p{color:#b7c9c1}
+main{max-width:760px;margin:30px auto;padding:20px}
+h2{color:#57d6a1}
+.file{
+  display:flex;justify-content:space-between;align-items:center;
+  gap:12px;padding:17px;margin:12px 0;
+  border:1px solid #29483e;border-radius:12px;background:#12231e
+}
+.file small{display:block;color:#a8bbb2}
+a.btn{
+  background:#28a878;color:#06150f;padding:9px 15px;
+  border-radius:8px;text-decoration:none;font-weight:bold
+}
+footer{text-align:center;padding:30px;color:#91a89e;font-size:13px}
+@media(max-width:480px){
+ .file{align-items:flex-start;flex-direction:column}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">EDU-PLC</div>
+  <h1>Educational Automation Controller</h1>
+  <p>ISA · Instrumentation & Automated Systems</p>
+  <p>Hardware Documentation · Revision 1.0 · 2026</p>
+</header>
+
+<main>
+<h2>Project Overview</h2>
+<p>
+EDU-PLC is an educational automation controller
+designed for learning electronics, programming
+and industrial automation.
+</p>
+
+<h2>Project Downloads</h2>
+
+<div class="file">
+  <div><b>KiCad Project</b><small>Editable PCB and schematic source</small></div>
+  <a class="btn" href="files/KiCad_Project.zip">Download</a>
+</div>
+
+<div class="file">
+  <div><b>Gerber Files</b><small>PCB manufacturing package</small></div>
+  <a class="btn" href="files/Gerber_Files.zip">Download</a>
+</div>
+
+<div class="file">
+  <div><b>Schematic PDF</b><small>Electrical circuit diagram</small></div>
+  <a class="btn" href="files/Schematic.pdf">Download</a>
+</div>
+
+<div class="file">
+  <div><b>Bill of Materials</b><small>Components list</small></div>
+  <a class="btn" href="files/BOM.xlsx">Download</a>
+</div>
+
+<div class="file">
+  <div><b>User Manual</b><small>Installation and operating guide</small></div>
+  <a class="btn" href="files/User_Manual.pdf">Download</a>
+</div>
+</main>
+
+<footer>
+Designed by Abdelbasat Baghdadi<br>
+Supervised by [TEACHER NAME]<br>
+Made in Morocco · Educational Use Only
+</footer>
+</body>
+</html>
